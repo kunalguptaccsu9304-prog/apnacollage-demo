@@ -1,3 +1,4 @@
 # apnacollage-demo
-this is my first git repository
-author - kunalgupta
+this is my first git repository.
+<dr>
+Author - kunalgupta.
